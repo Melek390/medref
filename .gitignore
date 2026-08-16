@@ -1,0 +1,23 @@
+# secrets — never commit
+.env
+
+# runtime data: database, logs, downloaded PDFs, saved settings
+data/
+
+# downloaded articles, wherever the PDF folder is pointed
+*.pdf
+*.part
+
+# python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# editors / OS
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
